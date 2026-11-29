@@ -55,7 +55,7 @@ Chọn bản cho thiết bị của bạn. Chỉ cần cài **một** trong các
 
 | Thiết bị | Tải về | Lưu ý khi cài |
 |---|---|---|
-| 🤖 **Android** | [**Tải Subly-android-v0.1.28.apk**](https://github.com/subly-ps/subly-releases/releases/download/android-v0.1.28/Subly-android-v0.1.28.apk) | Mở file, cho phép **cài từ nguồn này** → Cài đặt |
+| 🤖 **Android** | [**Tải Subly-android-v0.1.29.apk**](https://github.com/subly-ps/subly-releases/releases/download/android-v0.1.29/Subly-android-v0.1.29.apk) | Mở file, cho phép **cài từ nguồn này** → Cài đặt |
 | 📱 **iPhone / iPad** | [**Tải trên App Store**](https://apps.apple.com/vn/app/subly-d%E1%BB%8Bch-game-console/id6838172772) | Mở link, bấm **Nhận** là cài xong, app tự cập nhật qua App Store |
 | 🍎 **Mac** | [**Tải Subly-macOS-v0.3.37.zip**](https://github.com/subly-ps/subly-releases/releases/download/mac-v0.3.37/Subly-macOS-v0.3.37.zip) | Phải chạy **1 lệnh Terminal**, xem [bên dưới](#mac) |
 | 🪟 **Windows** | [**Tải Subly-Windows-v0.3.19.zip**](https://github.com/subly-ps/subly-releases/releases/download/win-v0.3.19/Subly-Windows-v0.3.19.zip) | Giải nén, mở `Subly.exe`. SmartScreen chặn thì bấm **More info → Run anyway** |
